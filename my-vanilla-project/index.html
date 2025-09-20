@@ -1,13 +1,293 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>Мой проект</title>
-    <link rel="stylesheet" href="css/styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best Gold - Ювелирные украшения</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&family=Montserrat:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/ctyles.css">
 </head>
 <body>
-    <!-- Здесь Builder вставит контент -->
-    <div id="builder-content"></div>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero__container">
+            <div class="hero__content">
+                <img src="https://api.builder.io/api/v1/image/assets/TEMP/162ccbb3398d53a61c35af24f306687b751eaaef?width=2220" alt="Модель с золотой картой" class="hero__image">
+            </div>
+            <div class="hero__form-card">
+                <div class="form-card">
+                    <h2 class="form-card__title">
+                        ДЕНЬГИ ВМЕСТО БОНУСОВ!<br>
+                        Зарегистрируйтесь и получите персональный код.<br>
+                        Обменяйте код на карту в наших магазинах<br>
+                        Купите по карте сами или подарите близким
+                    </h2>
+                    <form class="form-card__form">
+                        <input type="email" placeholder="Почта *" class="form-card__input" required>
+                        <input type="tel" placeholder="Телефон * . +7 (___) ___-__-__" class="form-card__input" required>
+                        <button type="submit" class="form-card__button">Получить код на 50 000 р</button>
+                        <p class="form-card__disclaimer">*Нажимая на кнопку, вы соглашаетесь на <a href="#">обработку персональных данных</a></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo Banner -->
+    <section class="promo-banner">
+        <div class="container">
+            <h1 class="promo-banner__title">
+                <span class="promo-banner__title--light">ДЕНЬГИ ВМЕСТО БОНУСОВ!</span><br>
+                <span class="promo-banner__title--regular">ЗАБЕРИТЕ ПОДАРОЧНУЮ КАРТУ до </span>
+                <span class="promo-banner__title--bold">50 000</span>
+                <span class="promo-banner__title--bold"> р.</span>
+            </h1>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products">
+        <div class="container">
+            <div class="products__grid">
+                <article class="product-card">
+                    <div class="product-card__image-wrapper">
+                        <img src="https://api.builder.io/api/v1/image/assets/TEMP/90e3084c02400477d6433b6a7c8a1dfeed9e6945?width=560" alt="Серьги из красного золота" class="product-card__image">
+                    </div>
+                    <div class="product-card__content">
+                        <div class="product-card__badge">-55%</div>
+                        <div class="product-card__prices">
+                            <span class="product-card__current-price">85 555 ₽</span>
+                            <span class="product-card__old-price">190 124 ₽</span>
+                        </div>
+                        <h3 class="product-card__title">Серьги из красного золота</h3>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-card__image-wrapper">
+                        <img src="https://api.builder.io/api/v1/image/assets/TEMP/90e3084c02400477d6433b6a7c8a1dfeed9e6945?width=560" alt="Серьги из красного золота" class="product-card__image">
+                    </div>
+                    <div class="product-card__content">
+                        <div class="product-card__badge">-55%</div>
+                        <div class="product-card__prices">
+                            <span class="product-card__current-price">85 555 ₽</span>
+                            <span class="product-card__old-price">190 124 ₽</span>
+                        </div>
+                        <h3 class="product-card__title">Серьги из красного золота</h3>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-card__image-wrapper">
+                        <img src="https://api.builder.io/api/v1/image/assets/TEMP/90e3084c02400477d6433b6a7c8a1dfeed9e6945?width=560" alt="Серьги из красного золота" class="product-card__image">
+                    </div>
+                    <div class="product-card__content">
+                        <div class="product-card__badge">-55%</div>
+                        <div class="product-card__prices">
+                            <span class="product-card__current-price">85 555 ₽</span>
+                            <span class="product-card__old-price">190 124 ₽</span>
+                        </div>
+                        <h3 class="product-card__title">Серьги из красного золота</h3>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-card__image-wrapper">
+                        <img src="https://api.builder.io/api/v1/image/assets/TEMP/90e3084c02400477d6433b6a7c8a1dfeed9e6945?width=560" alt="Серьги из красного золота" class="product-card__image">
+                    </div>
+                    <div class="product-card__content">
+                        <div class="product-card__badge">-55%</div>
+                        <div class="product-card__prices">
+                            <span class="product-card__current-price">85 555 ₽</span>
+                            <span class="product-card__old-price">190 124 ₽</span>
+                        </div>
+                        <h3 class="product-card__title">Серьги из красного золота</h3>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-card__image-wrapper">
+                        <img src="https://api.builder.io/api/v1/image/assets/TEMP/90e3084c02400477d6433b6a7c8a1dfeed9e6945?width=560" alt="Серьги из красного золота" class="product-card__image">
+                    </div>
+                    <div class="product-card__content">
+                        <div class="product-card__badge">-55%</div>
+                        <div class="product-card__prices">
+                            <span class="product-card__current-price">85 555 ₽</span>
+                            <span class="product-card__old-price">190 124 ₽</span>
+                        </div>
+                        <h3 class="product-card__title">Серьги из красного золота</h3>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section class="catalog-section">
+        <div class="container">
+            <h2 class="catalog-section__title">
+                <span class="catalog-section__title--light">НОВЫЙ КАТАЛОГ </span>
+                <span class="catalog-section__title--bold">«ЗОЛОТО РУССКИХ мастеров»</span>
+            </h2>
+        </div>
+        <div class="catalog-content">
+            <div class="catalog-form-card">
+                <h3 class="catalog-form-card__title">
+                    Скачайте каталог<br>
+                    новинок FW 2026<br><br>
+                    Скидка на золото<br>
+                    уже внутри
+                </h3>
+                <form class="catalog-form-card__form">
+                    <input type="text" placeholder="Имя*" class="catalog-form-card__input" required>
+                    <input type="email" placeholder="Почта *" class="catalog-form-card__input" required>
+                    <input type="tel" placeholder="Телефон * . +7 (___) ___-__-__" class="catalog-form-card__input" required>
+                    <button type="submit" class="catalog-form-card__button">Скачать каталог</button>
+                    <p class="catalog-form-card__disclaimer">*Нажимая на кнопку, вы соглашаетесь на <a href="#">обработку персональных данных</a></p>
+                </form>
+            </div>
+            <div class="catalog-banner">
+                <div class="catalog-banner__content">
+                    <h3 class="catalog-banner__subtitle">Коллекции</h3>
+                    <div class="catalog-banner__title-wrapper">
+                        <h2 class="catalog-banner__title">
+                            РУССКИХ<br>
+                            МАСТЕРОВ
+                        </h2>
+                        <img src="https://api.builder.io/api/v1/image/assets/TEMP/3cfbc0d08f3df4044bf4f0982f8ec0789905a4fe?width=1088" alt="Золотая цепочка" class="catalog-banner__decoration">
+                    </div>
+                    <p class="catalog-banner__from">от BEST GOLD</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- September Purchases Section -->
+    <section class="purchases-section">
+        <div class="container">
+            <h2 class="purchases-section__title">
+                <span class="purchases-section__title--light">УКРАШЕНИЯ</span>
+                <span class="purchases-section__title--bold">, КОТОРЫЕ КУПИЛИ В Сентябре</span>
+            </h2>
+            <div class="purchases__grid">
+                <article class="product-card">
+                    <div class="product-card__image-wrapper">
+                        <img src="https://api.builder.io/api/v1/image/assets/TEMP/90e3084c02400477d6433b6a7c8a1dfeed9e6945?width=560" alt="Серьги из красного золота" class="product-card__image">
+                    </div>
+                    <div class="product-card__content">
+                        <div class="product-card__badge">-55%</div>
+                        <div class="product-card__prices">
+                            <span class="product-card__current-price">85 555 ₽</span>
+                            <span class="product-card__old-price">190 124 ₽</span>
+                        </div>
+                        <h3 class="product-card__title">Серьги из красного золота</h3>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-card__image-wrapper">
+                        <img src="https://api.builder.io/api/v1/image/assets/TEMP/90e3084c02400477d6433b6a7c8a1dfeed9e6945?width=560" alt="Серьги из красного золота" class="product-card__image">
+                    </div>
+                    <div class="product-card__content">
+                        <div class="product-card__badge">-55%</div>
+                        <div class="product-card__prices">
+                            <span class="product-card__current-price">85 555 ₽</span>
+                            <span class="product-card__old-price">190 124 ₽</span>
+                        </div>
+                        <h3 class="product-card__title">Серьги и�� красного золота</h3>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-card__image-wrapper">
+                        <img src="https://api.builder.io/api/v1/image/assets/TEMP/90e3084c02400477d6433b6a7c8a1dfeed9e6945?width=560" alt="Серьги из красного золота" class="product-card__image">
+                    </div>
+                    <div class="product-card__content">
+                        <div class="product-card__badge">-55%</div>
+                        <div class="product-card__prices">
+                            <span class="product-card__current-price">85 555 ₽</span>
+                            <span class="product-card__old-price">190 124 ₽</span>
+                        </div>
+                        <h3 class="product-card__title">Серьги из красного золота</h3>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-card__image-wrapper">
+                        <img src="https://api.builder.io/api/v1/image/assets/TEMP/90e3084c02400477d6433b6a7c8a1dfeed9e6945?width=560" alt="Серьги из красного золота" class="product-card__image">
+                    </div>
+                    <div class="product-card__content">
+                        <div class="product-card__badge">-55%</div>
+                        <div class="product-card__prices">
+                            <span class="product-card__current-price">85 555 ₽</span>
+                            <span class="product-card__old-price">190 124 ₽</span>
+                        </div>
+                        <h3 class="product-card__title">Серьги из красного золота</h3>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-card__image-wrapper">
+                        <img src="https://api.builder.io/api/v1/image/assets/TEMP/90e3084c02400477d6433b6a7c8a1dfeed9e6945?width=560" alt="Серьги из красного золота" class="product-card__image">
+                    </div>
+                    <div class="product-card__content">
+                        <div class="product-card__badge">-55%</div>
+                        <div class="product-card__prices">
+                            <span class="product-card__current-price">85 555 ₽</span>
+                            <span class="product-card__old-price">190 124 ₽</span>
+                        </div>
+                        <h3 class="product-card__title">Серьги из красного золота</h3>
+                    </div>
+                </article>
+            </div>
+            <div class="purchases__action">
+                <button class="purchases__button">СКИДКА ПРИ ПОКУПКЕ НА САЙТЕ</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery">
+        <div class="container">
+            <div class="gallery__main-image">
+                <img src="https://api.builder.io/api/v1/image/assets/TEMP/99138f14b23fa84e2167263b389d115cec7b603b?width=1568" alt="Украшения Best Gold" class="gallery__image">
+            </div>
+            <div class="gallery__grid">
+                <div class="gallery__grid-item">
+                    <img src="https://api.builder.io/api/v1/image/assets/TEMP/62e9e32b46530e21377f7ee924ad6ff853809f3c?width=926" alt="Золотые украшения" class="gallery__grid-image">
+                </div>
+                <div class="gallery__grid-item">
+                    <img src="https://api.builder.io/api/v1/image/assets/TEMP/230158274e44ec259a6f1db42bf97ae70e40978a?width=926" alt="Золотая цепочка" class="gallery__grid-image">
+                </div>
+                <div class="gallery__grid-item">
+                    <img src="https://api.builder.io/api/v1/image/assets/TEMP/f66d5d8769dac2db256565c673697c0a662f6154?width=926" alt="Золотые кольца" class="gallery__grid-image">
+                </div>
+                <div class="gallery__grid-item">
+                    <img src="https://api.builder.io/api/v1/image/assets/TEMP/1b4d9eef5ee3fb46b1abbb3eb5b64cb6691b6cc9?width=926" alt="Золотые серьги" class="gallery__grid-image">
+                </div>
+                <div class="gallery__grid-item gallery__grid-item--wide">
+                    <img src="https://api.builder.io/api/v1/image/assets/TEMP/e1bbd5ee113f78be5514d5641a9f22a7b14f4090?width=1960" alt="Коллекция украшений" class="gallery__grid-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-section__content">
+                <div class="contact-section__image">
+                    <img src="https://api.builder.io/api/v1/image/assets/TEMP/f6425932360b91b086e3618cd4069713d99ea74f?width=1590" alt="Пара с украшениями" class="contact-section__main-image">
+                </div>
+                <div class="contact-section__image">
+                    <img src="https://api.builder.io/api/v1/image/assets/TEMP/518cd6d3525403a1e27b4802c0f63b4c37fffcf9?width=1423" alt="Природа и украшения" class="contact-section__main-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
     <script src="js/script.js"></script>
 </body>
 </html>
