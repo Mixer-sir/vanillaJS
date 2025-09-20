@@ -1,4 +1,12 @@
 {
+  "name": "best-gold-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite my-vanilla-project --port 5173",
+    "build": "vite build my-vanilla-project",
+    "preview": "vite preview my-vanilla-project --port 5173"
+  },
   "devDependencies": {
     "vite": "^7.1.6"
   }
